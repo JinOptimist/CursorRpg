@@ -1,0 +1,16 @@
+{
+  "sets": {
+    "MCHome": {
+      "label": "Дом главного героя",
+      "path": "locations/MCHome",
+      "rooms": [
+        { "place": "MCHome/bedroom", "id": "спальня", "title": "Спальня главного героя" },
+        { "place": "MCHome/kitchen", "id": "кухня", "title": "Кухня" },
+        { "place": "MCHome/bathroom", "id": "ванная", "title": "Ванная" },
+        { "place": "MCHome/toilet", "id": "туалет", "title": "Туалет" },
+        { "place": "MCHome/entryway", "id": "прихожая", "title": "Прихожая" },
+        { "place": "MCHome/stairwell", "id": "подъезд", "title": "Подъезд" }
+      ]
+    }
+  }
+}

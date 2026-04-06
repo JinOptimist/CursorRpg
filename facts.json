@@ -1,0 +1,9 @@
+{
+  "facts": [
+    {
+      "key": "restartDays",
+      "title": "Один и тот же день",
+      "path": "facts/restartDays"
+    }
+  ]
+}
